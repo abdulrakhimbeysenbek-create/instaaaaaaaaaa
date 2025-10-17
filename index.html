@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Instagram</title>
+<style>
+
+
+  .phone {
+    max-width:420px;
+    height:920px;
+    margin:16px auto;
+    background:#0f1114;
+    border-radius:28px;
+    border:1px solid rgba(255,255,255,0.03);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+  }
+
+
+  .top {
+    padding:12px 16px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+  .top .left { display:flex; align-items:center; gap:12px; }
+  .username { 
+    color: white;
+    font-weight:700;
+     font-size:18px;
+      letter-spacing:0.2px; }
+
+  .profile {
+    padding:12px 16px;
+    display:flex;
+    gap:14px;
+    align-items:center;
+  }
+  .avatar {
+    width:86px;
+    height:86px;
+    border-radius:50%;
+    background:linear-gradient(180deg,#222,#111);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    flex: 0 0 86px;
+  }
+  .avatar img { 
+    width:100%; 
+    height:100%;
+    object-fit:cover; 
+    display:block; }
+
+  .meta {
+    color: white;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .counts {
+    display:flex;
+    gap:18px;
+    align-items:center;
+  }
+  .count { text-align:center; }
+  .count .num { display:block; font-weight:700; font-size:16px; }
+  .count .label { color: #b9bdc6; font-size:12px; }
+
+  .edit {
+    display:flex;
+    gap:8px;
+    margin-top:6px;
+  }
+  .btn {
+    flex:1;
+    padding:8px 10px;
+    border-radius:10px;
+    background:#202225;
+    color:#fff;
+    text-align:center;
+    font-size:14px;
+  }
+
+ 
+  .highlights {
+    padding:10px 12px;
+    display:flex;
+    gap:12px;
+    align-items:center;
+    overflow:auto;
+    
+    
+  }
+  .hl {
+    width:64px;
+    flex:0 0 64px;
+    text-align:center;
+  }
+  .hl .circle {
+    width:58px; 
+    height:58px; 
+    border-radius:50%;
+     background:#1a1c1f; 
+     display:flex; 
+     align-items:center;
+      justify-content:center;
+       overflow:hidden;
+        margin:0 auto 6px;
+  }
+  .hl img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+  
+  .tabs {
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:8px 0;
+    border-top:1px solid rgba(255,255,255,0.03);
+    border-bottom:1px solid rgba(255,255,255,0.03);
+  }
+  .icon {
+    width: 50px;
+    height: 50px;
+  }
+  .tabs button { background:transparent; border:none; color:#b9bdc6; font-size:20px; padding:10px; }
+
+ 
+  .posts {
+    padding:12px;
+    display:flex;
+    gap:6px;
+    overflow:auto;
+    flex:1 1 auto;
+  }
+  .post {
+    background:#111;
+    border-radius:6px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+    width:100%;
+    height:150px;
+  }
+  .stroke{
+    flex-direction: column;
+  }
+  ::-webkit-scrollbar{
+    width: 0px;
+    background:#0f1114;
+  }
+  .post img {
+    width:130px;
+    height:150px;
+    object-fit:cover;
+    display:block;
+  }
+
+  .bottom-nav {
+    height:62px;
+    border-top:1px solid rgba(255,255,255,0.03);
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    background:linear-gradient(to top, rgba(0,0,0,0.2), transparent);
+  }
+  
+  
+</style>
+</head>
+<body>
+  <div class="phone">
+   
+    <div class="top">
+      <div class="left">
+        
+        <div class="username">abdurakhim.kanatuly</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button style="background:transparent;border:none;color:#b9bdc6;font-size:20px;">＋</button>
+        <button style="background:transparent;border:none;color:#b9bdc6;font-size:20px;">≡</button>
+      </div>
+    </div>
+
+    
+    <div class="profile">
+      <div class="avatar">
+        
+        <img src="IMG_3223.jpg" alt="photo">
+      </div>
+      <div class="meta">
+        <div style="display:flex;align-items:center;gap:8px;justify-content:space-between;">
+          <div style="font-weight:700;">Abdu🎭</div>
+        </div>
+
+        <div class="counts">
+          <div class="count">
+            <span class="num">0</span>
+            <span class="label">публикации</span>
+          </div>
+          <div class="count">
+            <span class="num">500</span>
+            <span class="label">подписчики</span>
+          </div>
+          <div class="count">
+            <span class="num">201</span>
+            <span class="label">подписки</span>
+          </div>
+        </div>
+
+        <div class="edit">
+          <div class="btn">Изменить</div>
+          <div class="btn">Поделиться профилем</div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="highlights">
+      <div class="hl">
+        <div class="circle"><img src="IMG_3227.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">Добавить</div>
+      </div>
+      <div class="hl">
+        <div class="circle"><img src="IMG_3224.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">🐎❤️</div>
+      </div>
+      <div class="hl">
+        <div class="circle"><img src="IMG_3225.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">Abdu</div>
+      </div>
+      <div class="hl">
+        <div class="circle"><img src="IMG_3226.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">JIHC
+    </div>
+  </div>
+      <div class="hl">
+        <div class="circle"><img src="IMG_3224.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">🐎❤️</div>
+      </div>
+      <div class="hl">
+        <div class="circle"><img src="IMG_3225.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">Abdu</div>
+      </div>
+      <div class="hl">
+        <div class="circle"><img src="IMG_3226.jpg" alt="photo"></div>
+        <div style="font-size:12px;color:#b9bdc6;text-align:center;">JIHC
+    </div>
+  </div>
+
+
+</div>
+
+
+   
+    <div class="tabs">
+      <button><img class="icon" src="IMG_3216.jpg" ></button> 
+      <button><img class="icon"  src="IMG_3217.jpg" ></button>
+      <button><img class="icon" src="IMG_3218.jpg" ></button> 
+      <button><img class="icon" src="IMG_3219.jpg" ></button> 
+    </div>
+
+    
+    <div class="posts" role="list">
+     
+           <div class="stroke">
+      <div class="post"><img src="IMG_3225.jpg" alt="photo"></div>
+      <div class="post"><img src="IMG_1312.JPG" alt="photo"></div>
+      <div class="post"><img src="Снимок экрана 2025-10-16 в 07.13.28.png" alt="photo"></div>
+      </div>
+      <div class="stroke">
+      <div class="post"><img src="Снимок экрана 2025-10-16 в 07.13.46.png" alt="photo"></div>
+      <div class="post"><img src="Снимок экрана 2025-10-16 в 07.13.59.png" alt="photo"></div>
+      <div class="post"><img src="Снимок экрана 2025-10-16 в 07.14.26.png" alt="photo"></div>
+      </div>
+      <div class="stroke">
+      <div class="post"><img src="Снимок экрана 2025-10-16 в 07.14.40.png" alt="photo"></div>
+      <div class="post"><img src="Снимок экрана 2025-10-16 в 07.14.59.png" alt="photo"></div>
+      <div class="post"><img src="IMG_3226.jpg" alt="photo"></div>
+    </div>
+    </div>
+
+    
+    <div class="bottom-nav">
+      <button class="nav-btn">🏠</button>
+      <button class="nav-btn">🔍</button>
+      <button class="nav-btn">＋</button>
+      <button class="nav-btn">🎞️</button>
+      <button class="nav-btn">👤</button>
+    </div>
+  </div>
+</body>
+</html>
